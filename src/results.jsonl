@@ -1,0 +1,4 @@
+{"timestamp":"2025-09-17T01:50:36.373Z"}
+{"timestamp":"2025-09-17T01:58:01.291Z"}
+{"timestamp":"2025-09-17T02:33:53.755Z","success":true,"sent":true,"url":"https://www.facebook.com/profile.php?id=61579868462387","durationMs":43387,"message":"Hello, this is a test run.","messageButtonPresent":"Yes","messageSent":"Yes"}
+{"timestamp":"2025-09-17T02:52:18.440Z","success":true,"sent":true,"url":"https://www.facebook.com/profile.php?id=61579868462387","durationMs":43068,"message":"Hello, this is a test run.","messageButtonPresent":"Yes","messageSent":"Yes"}

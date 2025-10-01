@@ -1,0 +1,44 @@
+{
+    "title": "Actor Input Schema",
+    "description": "Defines inputs for the actor",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "List of URLs to start crawling from",
+            "editor": "requestListSources",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "url": {
+                        "title": "URL",
+                        "type": "string",
+                        "description": "The URL to start crawling from"
+                    }
+                }
+            }
+        },
+        "message": {
+            "title": "Message",
+            "type": "string",
+            "description": "The message to send to the Facebook profile",
+            "editor": "textarea"
+        },
+        "fb_email": {
+            "title": "Facebook Email Address",
+            "type": "string",
+            "description": "The email address used to log into Facebook",
+            "editor": "textfield"
+        },
+        "fb_password": {
+            "title": "Facebook Password",
+            "type": "string",
+            "description": "The password used to log into Facebook",
+            "editor": "textfield"
+        }
+    },
+    "required": ["startUrls", "message", "fb_email", "fb_password"],
+    "additionalProperties": false
+}
